@@ -131,7 +131,7 @@ A Set is a data object that holds information about a tournament set that took p
 * getLoserScore()
   * get the score of the loser in the GGSet
   * returns number | string
-* public async reportSet(winnerId: number)
+* public async reportSet(winnerId: number) **[Released on v1.1.0]**
   * reports a set to startgg using the winner id of the two players in the set
   * returns Promise<IGGSetReportingMutationData | null>, IGGSetReportingMutationData is an array of sets
 
